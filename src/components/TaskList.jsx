@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { TasksList, TasksItem, DeleteButton, Text } from "./module.TaskList";
+import { TasksList, TasksItem, DeleteButton, Text, Container} from "./module.TaskList";
 
 class TaskList extends Component {
   static tasks = [
@@ -17,6 +17,7 @@ this.forceUpdate();
 
   render() {
     return (
+      <Container>
       <TasksList>
         {TaskList.tasks.map((task) => (
           <TasksItem>
@@ -26,6 +27,7 @@ this.forceUpdate();
           </TasksItem>
         ))}
       </TasksList>
+      </Container>
     );
   }
 }

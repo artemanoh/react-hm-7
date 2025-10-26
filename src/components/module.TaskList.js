@@ -42,3 +42,16 @@ export const DeleteButton = styled.button`
   export const Text = styled.p`
   margin-bottom: 10px;
 `;
+
+export const Container = styled.div`
+  padding: 0 20px;
+  margin: 0 auto;
+
+  @media screen and (min-width: 768px) {
+    max-width: 768px;
+  }
+
+  @media screen and (min-width: 1200px) {
+    max-width: 1200px;
+  }
+`;

@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/react-hm-7/static/css/main.f855e6bc.css",
-    "main.js": "/react-hm-7/static/js/main.4a98692b.js",
+    "main.js": "/react-hm-7/static/js/main.d1d65159.js",
     "index.html": "/react-hm-7/index.html",
     "main.f855e6bc.css.map": "/react-hm-7/static/css/main.f855e6bc.css.map",
-    "main.4a98692b.js.map": "/react-hm-7/static/js/main.4a98692b.js.map"
+    "main.d1d65159.js.map": "/react-hm-7/static/js/main.d1d65159.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.4a98692b.js"
+    "static/js/main.d1d65159.js"
   ]
 }
